@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/psy6/static/css/main.6f00893b.css",
+    "main.js": "/psy6/static/js/main.5cb9f9de.js",
+    "static/js/453.85c45b55.chunk.js": "/psy6/static/js/453.85c45b55.chunk.js",
+    "index.html": "/psy6/index.html",
+    "main.6f00893b.css.map": "/psy6/static/css/main.6f00893b.css.map",
+    "main.5cb9f9de.js.map": "/psy6/static/js/main.5cb9f9de.js.map",
+    "453.85c45b55.chunk.js.map": "/psy6/static/js/453.85c45b55.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6f00893b.css",
+    "static/js/main.5cb9f9de.js"
+  ]
+}
